@@ -52,7 +52,7 @@ jobs:
       - name: Download artifact
         uses: actions/download-artifact@v4
         with:
-          name: employee-app
+          name: coffeesa-html
           path: ./build
          name: Deploy to GitHub Pages
          uses: peaceiris/actions-gh-pages@v3
